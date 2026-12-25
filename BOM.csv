@@ -1,0 +1,8 @@
+category,item,origin,usage_and_attribution,evidence
+三维与材质,机身、轮组、前杠、侧刷、底座、桌腿和室内场景,本单承接方用 Blender 与 Codex 辅助制作,按订单用途，无额外署名,01_project/Cove.blend + 02_assets/object_list.csv
+动画,绑定、三镜相机、动画曲线和缓存,本单工程与运动采样,同上,03_cache/Motion_check.json + shotlist.csv
+渲染与视频,576 张原图、三镜小样及正片,本单原生渲染与 FFmpeg 编码,同上,05_edit/Encoding.txt + SHA256SUMS.txt
+客户提供,题材与规格,原委托,按订单使用,Delivery_Annex.txt
+第三方成品素材,零项,无预制模型、贴图、音视频或动作文件,无另附许可或署名要求,License_Evidence.txt
+工具,Blender、FFmpeg、Codex、Python、OpenCV、Pillow,仅制作与核验时使用,未分发软件,08_preview/Build_check.txt
+图版文字,Arial、Consolas、微软雅黑,本机字体，仅栅格化核验图使用,未打包字体程序,08_preview/*.jpg

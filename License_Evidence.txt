@@ -1,0 +1,4 @@
+来源核对与许可附件索引
+1. 本单制作的模型、程序材质与动画可在 01_project/Cove.blend 中逐项检查。02_assets/object_list.csv 记录对象、类型、场景、绑定及材质，03_cache 下逐帧记录可对照相机与机构。08_preview/Build_check.txt 载有在独立目录重开的缺件检测和复渲对照结果。
+2. 第三方成品素材为零项。未加载外部模型库、下载纹理、成品动画、人物、音乐、配音、音效或视频，无对应外部素材许可、肖像许可或署名义务。工具本身不随项目分发。场景中无字体对象。工具列表和辅助制作情况见 BOM.csv。
+3. 本单可授权范围与使用方式见 Rights.txt，交付文件边界见 Delivery_Annex.txt。manifest.json 按文件列明字节数和 SHA-256，SHA256SUMS.txt 另含 manifest.json 自身的校验值。

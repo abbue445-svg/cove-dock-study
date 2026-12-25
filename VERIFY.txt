@@ -1,0 +1,31 @@
+COVE / v1.0    |    Blender 5.2.2 LTS    |    Windows x64
+Use the extracted directory containing the content of all seven archives.
+The validation utilities are read-only and optional. The source project does not depend on them.
+
+> python check_delivery.py Cove_BA038
+File hashes verified: 611
+S01 1 120 120 PNG RGB16 1920x1080 24fps
+S02 121 288 168 PNG RGB16 1920x1080 24fps
+S03 289 576 288 PNG RGB16 1920x1080 24fps
+Total distinct PNGs: 576
+Duration from frame count: 24.00 s
+All checks passed.
+
+> ffprobe -v error -count_frames -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,nb_read_frames,duration -of csv=p=0 Cove_BA038/07_output/Cove_1080p24.mp4
+h264,video,1920,1080,24/1,24.000000,576
+
+> blender -b --factory-startup --disable-autoexec Cove_BA038/01_project/Cove.blend --python-exit-code 1 -P probe_project.py
+COVE Blender 5.2.2 LTS d13f752e3b9c
+COVE Missing external dependencies: 0
+COVE S01 1 120 objects 474 bones 5 camera CAM_S01 samples 120
+COVE S02 121 288 objects 474 bones 5 camera CAM_S02 samples 168
+COVE S03 289 576 objects 474 bones 5 camera CAM_S03 samples 288
+COVE Project checks passed.
+
+Factory startup, auto-execution disabled. Independent CPU rerenders compared with the GPU RGB16 frames on the same workstation using a separate copy of the project.
+S01 frame 60    PSNR 46.619 dB    MAE 0.65758 / 255
+S02 frame 204    PSNR 47.518 dB    MAE 0.50166 / 255
+S03 frame 432    PSNR 47.085 dB    MAE 0.52482 / 255
+H.264 1920x1080 at 24 fps. 576 unique decoded frames. 24.000000 s. No audio track.
+Cache readback measured 2880 mesh samples (first vertex of five components per frame) and 576 camera matrices. The largest measured point discrepancy was below 0.00015 mm.
+No external compositing or nonlinear editing project. Production motion is editable in Blender. Software used includes Blender 5.2.2 LTS, FFmpeg 9.0.2, Python, Pillow, OpenCV and OpenAI Codex.
