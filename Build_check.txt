@@ -1,0 +1,14 @@
+COVE Blender 5.2.2 LTS d13f752e3b9c
+COVE Missing external dependencies: 0
+COVE S01 1 120 objects 474 bones 5 camera CAM_S01 samples 120
+COVE S02 121 288 objects 474 bones 5 camera CAM_S02 samples 168
+COVE S03 289 576 objects 474 bones 5 camera CAM_S03 samples 288
+COVE Project checks passed.
+
+Factory startup, auto-execution disabled. Independent CPU rerenders compared with the GPU RGB16 frames on the same workstation using a separate copy of the project.
+S01 frame 60    PSNR 46.619 dB    MAE 0.65758 / 255
+S02 frame 204    PSNR 47.518 dB    MAE 0.50166 / 255
+S03 frame 432    PSNR 47.085 dB    MAE 0.52482 / 255
+H.264 1920x1080 at 24 fps. 576 unique decoded frames. 24.000000 s. No audio track.
+Cache readback measured 2880 mesh samples (first vertex of five components per frame) and 576 camera matrices. The largest measured point discrepancy was below 0.00015 mm.
+No external compositing or nonlinear editing project. Production motion is editable in Blender. Software used includes Blender 5.2.2 LTS, FFmpeg 9.0.2, Python, Pillow, OpenCV and OpenAI Codex.
